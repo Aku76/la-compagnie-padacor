@@ -14,7 +14,11 @@
           {%- assign actif = false -%}
           {%- if page.url == item.url or page.url contains item.url and item.url != "/" -%}{%- assign actif = true -%}{%- endif -%}
           <li>
+            {%- if item.externe -%}
+            <a class="nav__lien" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.titre }}</a>
+            {%- else -%}
             <a class="nav__lien" href="{{ item.url | relative_url }}"{% if actif %} aria-current="page"{% endif %}>{{ item.titre }}</a>
+            {%- endif -%}
           </li>
         {%- endfor -%}
       </ul>
