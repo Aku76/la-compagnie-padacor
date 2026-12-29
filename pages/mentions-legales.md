@@ -2,20 +2,17 @@
 layout: page
 permalink: /mentions-legales/
 title: "Mentions légales"
-eyebrow: "Informations"
-intro: "Les informations légales du site de la Compagnie Padacor."
 description: "Mentions légales du site de la Compagnie Padacor."
 sitemap: false
 ---
 
 ## Éditeur du site
 
-**La Compagnie Padacor** — compagnie de théâtre d'improvisation.
-{{ site.region }}, {{ site.pays }}.
+**La Compagnie Padacor** — Compagnie de théâtre
+Association loi 1901 
+SIREN : 995 134 475
+Adresse : 311 Rue de Paris, 76300 Sotteville-Les-Rouen, Normandie, France
 Contact : [{{ site.email }}](mailto:{{ site.email }}).
-
-*(À compléter : forme juridique, numéro SIRET, licence entrepreneur·se de spectacles,
-responsable de la publication.)*
 
 ## Hébergement
 
