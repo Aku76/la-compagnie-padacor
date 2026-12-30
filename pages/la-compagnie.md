@@ -3,17 +3,17 @@ layout: page
 permalink: /la-compagnie/
 title: "La compagnie"
 eyebrow: "Qui sommes-nous"
-intro: "Une troupe d'improvisation née en Normandie, réunie par le goût de l'imprévu et des soirs qui laissent des traces."
+intro: "Une troupe d'improvisation née à Rouen en Normandie, réunie par le goût de l'imprévu et des soirs qui laissent des traces."
 description: "L'histoire de la Compagnie Padacor, troupe d'improvisation normande : sa démarche poétique et guinguette, et l'équipe de comédien·nes qui la fait vivre."
 ---
 
 ## Notre histoire
 
-La Compagnie Padacor est née d'une bande d'ami·es qui s'est rencontrée au Steac Frit et n'avaient qu'une idée en tête : monter
+La Compagnie Padacor est née d'une bande d'ami·es qui s'est rencontrée au Steac Frit à Rouen et n'avaient qu'une idée en tête : monter
 sur scène sans savoir ce qui allait s'y passer. De fil en aiguille, et de guirlande en
 guirlande, le jeu est devenu une troupe, et la troupe est devenue une compagnie.
 
-Depuis, on sillonne la Normandie pour offrir un théâtre **vivant, généreux et poétique**, où le
+Depuis Rouen, on sillonne la Normandie, pour offrir un théâtre **vivant, généreux et poétique**, où le
 public n'est jamais spectateur passif : c'est lui qui souffle les mots, les lieux, les
 émotions à partir desquels tout s'invente.
 
