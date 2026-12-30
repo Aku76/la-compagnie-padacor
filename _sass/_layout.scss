@@ -81,7 +81,7 @@
 }
 
 .nav { display: flex; align-items: center; gap: clamp(1rem, 2.5vw, 2rem); }
-.nav__liens { display: flex; gap: clamp(1rem, 2.2vw, 1.9rem); list-style: none; margin: 0; padding: 0; }
+.nav__liens { display: flex; gap: clamp(.7rem, 1.4vw, 1.2rem); list-style: none; margin: 0; padding: 0; }
 .nav__lien {
   color: var(--brume);
   font-size: 0.95rem;
