@@ -83,8 +83,8 @@ nav:
   - { titre: "Spectacles", url: "/spectacles/" }
   - { titre: "Iels parlent de nous", url: "/iels-parlent-de-nous/" }
   - { titre: "La compagnie", url: "/la-compagnie/" }
-  - { titre: "Contact", url: "/contact/" }
   - { titre: "Nous Soutenir", url: "https://www.helloasso.com/associations/la-compagnie-padacor/formulaires/1", externe: true }
+  - { titre: "Contact", url: "/contact/" }
 
 exclude:
   - Gemfile
