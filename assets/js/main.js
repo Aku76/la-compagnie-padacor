@@ -25,13 +25,36 @@
       bascule.setAttribute("aria-label", ouvert ? "Fermer le menu" : "Ouvrir le menu");
     });
 
+    var fermerMenu = function () {
+      nav.classList.remove("est-ouverte");
+      bascule.setAttribute("aria-expanded", "false");
+      bascule.setAttribute("aria-label", "Ouvrir le menu");
+    };
+
     // Referme le menu après un clic sur un lien
     nav.querySelectorAll(".nav__lien").forEach(function (lien) {
-      lien.addEventListener("click", function () {
-        nav.classList.remove("est-ouverte");
-        bascule.setAttribute("aria-expanded", "false");
-      });
+      lien.addEventListener("click", fermerMenu);
     });
+
+    // Bascule sur le menu replié dès que les onglets ne tiennent plus sur une
+    // seule ligne (plutôt que d'attendre une largeur d'écran fixe).
+    var barre = document.querySelector(".site-entete__barre");
+    if (entete && barre) {
+      var majCompacte = function () {
+        var etaitCompacte = entete.classList.contains("est-compacte");
+        // On mesure toujours la version dépliée du menu.
+        entete.classList.remove("est-compacte");
+        var deborde = barre.scrollWidth > barre.clientWidth + 1;
+        entete.classList.toggle("est-compacte", deborde);
+        if (etaitCompacte && !deborde) fermerMenu();
+      };
+      majCompacte();
+      window.addEventListener("resize", majCompacte, { passive: true });
+      window.addEventListener("load", majCompacte);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(majCompacte);
+      }
+    }
   }
 
   // --- Pop-up « site en construction » : uniquement à la toute première visite ---
